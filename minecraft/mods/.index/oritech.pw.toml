@@ -1,16 +1,16 @@
-filename = 'oritech-neoforge-1.21.1-1.0.0-rc3.jar'
+filename = 'oritech-neoforge-1.21.1-1.0.0.jar'
 name = 'Oritech'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
+x-prismlauncher-release-type = 'release'
 
 [download]
-hash = '4786ddbfd6772c5ce6e2320ea3c0c7b6ebf15a2af325ca25f6413d172745b4c23d3750c94bb03a0c575c9c718aead5b4eba5283a458e4acf03e8bff56d6caf06'
+hash = '8e5a58aa719e7ad4c1af6ee63834e0a35a4cf05adcc77a33ce30c1c6972ffe8915d1b94c31af76f076eafa31696ac46cb6c563a3684ce830af237384ede5701f'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/4sYI62kA/versions/Rbq67z8z/oritech-neoforge-1.21.1-1.0.0-rc3.jar'
+url = 'https://cdn.modrinth.com/data/4sYI62kA/versions/UhDGk2GS/oritech-neoforge-1.21.1-1.0.0.jar'
 
 [update.modrinth]
 mod-id = '4sYI62kA'
-version = 'Rbq67z8z'
+version = 'UhDGk2GS'

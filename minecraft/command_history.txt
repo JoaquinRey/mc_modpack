@@ -18,3 +18,4 @@
 /locate structure minecraft:monument
 /locate structure betteroceanmonuments:ocean_monument
 /tp @s 64 ~ -704
+/kill
