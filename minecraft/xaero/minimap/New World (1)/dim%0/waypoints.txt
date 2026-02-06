@@ -1,0 +1,13 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:deep dark:D:-1996:-16:-1966:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:ocean:O:101:36:-5292:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:trial:T:-495:-4:-794:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:village:V:-261:63:-674:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:lava:L:-335:-54:-357:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint:D:-473:-6:-456:0:false:1:gui.xaero_default:false:0:1:true
+waypoint:new home:N:-405:64:-502:12:false:0:gui.xaero_default:false:0:0:false
+waypoint:home:H:-98:67:20:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-242:-56:-66:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:gui.xaero_deathpoint_old:D:-308:39:94:0:false:2:gui.xaero_default:false:0:1:true

@@ -1,0 +1,9 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:deep dark:D:-849:-39:-421:4:false:0:gui.xaero_default:false:0:0:false
+waypoint:cool village:C:-886:79:-421:12:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint:D:-534:-37:-483:0:false:1:gui.xaero_default:false:0:1:true
+waypoint:house:H:-565:64:-566:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:tmp:T:-220:64:-165:15:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-153:-28:-251:0:false:2:gui.xaero_default:false:0:1:true

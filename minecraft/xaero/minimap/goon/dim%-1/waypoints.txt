@@ -1,0 +1,7 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:ender goonies:E:-494:70:-333:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:ender:E:-406:49:-118:14:false:0:gui.xaero_default:false:0:0:false
+waypoint:blaze:B:134:74:-497:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:fortress:F:86:50:-426:2:false:0:gui.xaero_default:false:0:0:false

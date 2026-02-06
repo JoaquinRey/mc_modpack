@@ -1,0 +1,16 @@
+filename = 'mcwbyg-neoforge-1.21.1-1.5.jar'
+name = "Macaw's Oh The Biomes You'll Go / We've Gone"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5aba05ccd1ee351bf4b91560cabb81c5019b246aae24542d72bf067085ea0813f25c380f832a13f024efe246fbe2a700a40fa7daa4fbdf66cdb64f2844451824'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/s4B19O5h/versions/POZ8yWWK/mcwbyg-neoforge-1.21.1-1.5.jar'
+
+[update.modrinth]
+mod-id = 's4B19O5h'
+version = 'POZ8yWWK'

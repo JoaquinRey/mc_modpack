@@ -1,0 +1,20 @@
+/gamerule keepInventory true
+/veinminer activation
+/veinminer setup
+/seed
+/locate structure betteroceanmonuments:ocean_monument
+/tp @s 128 ~ -5296
+/locate biome jungl
+/locate biome minecraft:jungle
+/tp @s -1557 64 -2838
+/locate biome minecraft:deep_dark
+/tp @s -2004 0 -1975
+/gamerule keepInventory true
+/gamemode spectator
+/gamemode creative
+/locate biome minecraft:jungle
+/tp @s 136 64 1164
+/locate structure minecraft:
+/locate structure minecraft:monument
+/locate structure betteroceanmonuments:ocean_monument
+/tp @s 64 ~ -704

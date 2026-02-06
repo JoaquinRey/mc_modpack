@@ -1,0 +1,16 @@
+filename = 'Veinminer-neoforge-3.1.0+mc1.21.1.jar'
+name = 'Veinminer'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '91c3cda73b1a2b755f9e0bea0924968c6e63a7b2b4d9179e7cd51b4aabae52789493609ba9cb2d0256caf1538123d6e2cbdbb5f0ecc472bfd7896ce4ca003d30'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MnavVAzj/versions/GQTyn4yv/Veinminer-neoforge-3.1.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'MnavVAzj'
+version = 'GQTyn4yv'

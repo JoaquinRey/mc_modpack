@@ -1,0 +1,16 @@
+filename = 'tide-neoforge-1.21.1-2.0.2.jar'
+name = 'Tide 2'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'acac877bdf35a58c3b1b948d7179fc7b46499604e16cd177bbe757b6992b9a0dadd52fff064d0e063c192c512bbbb1358bd48f2b296dc0d2171fd7df9616a5b8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/die1AF7i/versions/ZkC4LC7H/tide-neoforge-1.21.1-2.0.2.jar'
+
+[update.modrinth]
+mod-id = 'die1AF7i'
+version = 'ZkC4LC7H'

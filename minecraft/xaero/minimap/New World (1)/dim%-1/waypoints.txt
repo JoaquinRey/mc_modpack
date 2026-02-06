@@ -1,0 +1,7 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:fortress:F:45:73:-228:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:other bastion:O:-811:69:161:1:false:0:gui.xaero_default:false:0:0:false
+waypoint:basin:B:-334:85:113:2:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-280:23:120:0:false:2:gui.xaero_default:false:0:1:true

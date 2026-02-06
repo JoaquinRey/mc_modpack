@@ -1,0 +1,16 @@
+filename = 'inventorypets-2.2.6.jar'
+name = 'Inventory Pets'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'a593cc89d3baa3b42cd5bad6e6b6dfeea3fed387a5b82a075517e5ce3741113936c0b2f153a13c8c22dc4f90bb374fedcd8c949c768d548c8a428b03a9eae037'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hrbIt8wl/versions/uHFwtSoy/inventorypets-2.2.6.jar'
+
+[update.modrinth]
+mod-id = 'hrbIt8wl'
+version = 'uHFwtSoy'

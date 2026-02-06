@@ -1,0 +1,16 @@
+filename = "L_Ender's Cataclysm 1.21.1-3.21.jar"
+name = "L_Ender's Cataclysm"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e22190d729c9add88d83f2277eb0949ee5b2552317afb4b49333b7a6b399620fe7056901005ff6cb636dcbfeacb219d2db37edea0f96b6c2b1df6a97f75ffcae'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/46KJle7n/versions/2sYwGFQJ/L_Ender%27s Cataclysm 1.21.1-3.21.jar'
+
+[update.modrinth]
+mod-id = '46KJle7n'
+version = '2sYwGFQJ'

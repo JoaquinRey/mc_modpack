@@ -1,0 +1,16 @@
+filename = 'mekmm-1.21.1-1.3.0.jar'
+name = 'Mekanism:More Machine'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '1b600493c2654c44f3188068b72af222e675124de9d420c219f18be7f445535a5bf5a28e473da2eed3d8aebcb8fb12ec148f1de4d1bcab5214903223048bfe2b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qDJXZJTz/versions/N4s1lG0F/mekmm-1.21.1-1.3.0.jar'
+
+[update.modrinth]
+mod-id = 'qDJXZJTz'
+version = 'N4s1lG0F'

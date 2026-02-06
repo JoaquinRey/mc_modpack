@@ -1,0 +1,16 @@
+filename = 'applied-generators-0.2.2.jar'
+name = 'Applied Generators'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '7c7c05631d24d37a936d205f6aaee3ea897d056778ded0db23256c6d7193e4913ebcb0e8404bbf12e81f7a8dd4415fb365f0608553a172dcc3a74b057b521747'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/y1qmWFWM/versions/epvDbwPf/applied-generators-0.2.2.jar'
+
+[update.modrinth]
+mod-id = 'y1qmWFWM'
+version = 'epvDbwPf'

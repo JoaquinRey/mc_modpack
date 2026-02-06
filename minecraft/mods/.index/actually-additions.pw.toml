@@ -1,0 +1,16 @@
+filename = 'actuallyadditions-1.3.24+mc1.21.1.jar'
+name = 'Actually Additions'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = 'c83281ec1bedbb66f9b59d5ed0b81918e95a4a97c9c4acf6aba22db47475120b1fb4ba97910f7a6e21ca9594e77308196c9240d93b95773ea9f6051f0b0800f2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4K7Q3nqd/versions/NFKnr1Zm/actuallyadditions-1.3.24%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = '4K7Q3nqd'
+version = 'NFKnr1Zm'

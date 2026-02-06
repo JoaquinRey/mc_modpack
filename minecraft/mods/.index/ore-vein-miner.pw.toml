@@ -1,0 +1,82 @@
+filename = 'ore-vein-miner-1.0.jar'
+name = 'Ore Vein Miner'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.20.5 rc1',
+    '1.20.5 rc2',
+    '1.20.5 rc3',
+    '1.20.6 rc1',
+    '1.21',
+    '1.21 Pre-Release 1',
+    '1.21 Pre-Release 2',
+    '1.21 Pre-Release 3',
+    '1.21 Pre-Release 4',
+    '1.21 rc1',
+    '1.21.1',
+    '1.21.1 rc1',
+    '1.21.10',
+    '1.21.10 rc1',
+    '1.21.11',
+    '1.21.11 Pre-Release 1',
+    '1.21.11 Pre-Release 2',
+    '1.21.11 Pre-Release 3',
+    '1.21.11 Pre-Release 4',
+    '1.21.11 Pre-Release 5',
+    '1.21.11 rc1',
+    '1.21.11 rc2',
+    '1.21.11 rc3',
+    '1.21.2',
+    '1.21.2 Pre-Release 1',
+    '1.21.2 Pre-Release 2',
+    '1.21.2 Pre-Release 3',
+    '1.21.2 Pre-Release 4',
+    '1.21.2 Pre-Release 5',
+    '1.21.2 rc1',
+    '1.21.2 rc2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4 Pre-Release 1',
+    '1.21.4 Pre-Release 2',
+    '1.21.4 Pre-Release 3',
+    '1.21.4 rc1',
+    '1.21.4 rc2',
+    '1.21.4 rc3',
+    '1.21.5',
+    '1.21.5 Pre-Release 1',
+    '1.21.5 Pre-Release 2',
+    '1.21.5 Pre-Release 3',
+    '1.21.5 rc1',
+    '1.21.5 rc2',
+    '1.21.6',
+    '1.21.6 Pre-Release 1',
+    '1.21.6 Pre-Release 2',
+    '1.21.6 Pre-Release 3',
+    '1.21.6 Pre-Release 4',
+    '1.21.6 rc1',
+    '1.21.7',
+    '1.21.7 rc1',
+    '1.21.7 rc2',
+    '1.21.8',
+    '1.21.8 rc1',
+    '1.21.9',
+    '1.21.9 Pre-Release 1',
+    '1.21.9 Pre-Release 2',
+    '1.21.9 Pre-Release 3',
+    '1.21.9 Pre-Release 4',
+    '1.21.9 rc1',
+    '26.1 snapshot 1',
+    '26.1 snapshot 2',
+    '26.1 snapshot 3'
+]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '56b7749d4f566d9bcc06673799982c5430ba4af820a3862c9a3270189070da6e08ffa2111866e1d90b1b324010b98afb7f54758ebbbe0a052ad65aec9f08bbae'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Xl2GihRU/versions/f1UDmNmz/ore-vein-miner-1.0.jar'
+
+[update.modrinth]
+mod-id = 'Xl2GihRU'
+version = 'f1UDmNmz'

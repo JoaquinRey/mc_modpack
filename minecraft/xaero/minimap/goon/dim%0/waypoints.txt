@@ -1,0 +1,7 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:portal:P:-874:-2:-2152:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:stronghold:S:-918:5:-2140:14:false:0:gui.xaero_default:false:0:0:false
+waypoint:illager boat:I:-651:62:-1346:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:home:H:-576:64:-567:10:false:0:gui.xaero_default:false:0:0:false

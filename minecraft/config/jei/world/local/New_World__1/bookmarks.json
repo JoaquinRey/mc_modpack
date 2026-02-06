@@ -1,0 +1,12 @@
+[
+  {"version":2},
+  {"recipe":"ae2:network/cables/glass_fluix","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"ae2:network/parts/quartz_fiber_part","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mysticalagriculture:prosperity_gemstone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:module_energy_unit","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:module_excavation_escalation_unit","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"industrialforegoing:fluid_transporter_type","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"apothic_enchanting:hellshelf","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"apothic_enchanting:endshelf","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"apothic_enchanting:seashelf","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

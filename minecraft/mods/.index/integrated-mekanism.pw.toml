@@ -1,0 +1,16 @@
+filename = 'integratedmekanism-1.21.1-neoforge-1.0.3-89.jar'
+name = 'Integrated Mekanism'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '8bf734dac49999c04f210b65c84a4881cde2eec94c2d0ec77352ceb900a80c4486ecd362a80fd62752cceef10cb8bb74be6ea00ea84a7be03bf906faa583691e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NknNmkiU/versions/jPIq7jrF/integratedmekanism-1.21.1-neoforge-1.0.3-89.jar'
+
+[update.modrinth]
+mod-id = 'NknNmkiU'
+version = 'jPIq7jrF'
